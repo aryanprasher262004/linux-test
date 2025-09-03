@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 line 3 from feature  branch
+=======
+Line 1 from  main branch 
+>>>>>>> b0aa160 ( initial commit : added line 1)
